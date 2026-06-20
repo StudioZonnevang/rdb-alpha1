@@ -279,18 +279,57 @@ INSERT INTO public.galaxy VALUES (6, 'Sagittarius', 12.0, 'Dwarf spheroidal gala
 -- Data for Name: moon; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
+INSERT INTO public.moon VALUES (1, 'the Moon', 3, 3475, 'visited by humans');
+INSERT INTO public.moon VALUES (2, 'Phobos', 4, NULL, NULL);
+INSERT INTO public.moon VALUES (3, 'Deimos', 4, NULL, NULL);
+INSERT INTO public.moon VALUES (4, 'Metis', 5, 3000, NULL);
+INSERT INTO public.moon VALUES (5, 'Adrastea', 5, NULL, NULL);
+INSERT INTO public.moon VALUES (6, 'Amalthea', 5, NULL, NULL);
+INSERT INTO public.moon VALUES (7, 'Thebe', 5, NULL, NULL);
+INSERT INTO public.moon VALUES (8, 'Ganymede', 5, NULL, NULL);
+INSERT INTO public.moon VALUES (9, 'Callisto', 5, NULL, NULL);
+INSERT INTO public.moon VALUES (10, 'Io', 5, NULL, NULL);
+INSERT INTO public.moon VALUES (11, 'Europa', 5, NULL, NULL);
+INSERT INTO public.moon VALUES (12, 'Mimas', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (13, 'Enceladus', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (14, 'Tethys', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (15, 'Dione', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (16, 'Calypso', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (17, 'Telesto', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (18, 'Helene', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (19, 'Polydeuces', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (20, 'Rhea', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (21, 'Titan', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (22, 'Hyperion', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (23, 'Iapetus', 6, NULL, NULL);
+INSERT INTO public.moon VALUES (24, 'Titania', 7, NULL, NULL);
 
 
 --
 -- Data for Name: planet; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
+INSERT INTO public.planet VALUES (1, 'Mercury', 1, false, 'A rocky planet with a trace atmosphere.');
+INSERT INTO public.planet VALUES (2, 'Venus', 1, false, 'A planet with no liquid water and the densest atmosphere for a rocky planet in the solar system');
+INSERT INTO public.planet VALUES (3, 'Earth', 1, true, 'Ocean world and only known planet to harbour life.');
+INSERT INTO public.planet VALUES (4, 'Mars', 1, false, 'Desert-like planet with a tenuous atmosphere.');
+INSERT INTO public.planet VALUES (5, 'Jupiter', 1, false, 'Most massive and bigest planet in the solar system.');
+INSERT INTO public.planet VALUES (6, 'Saturn', 1, false, 'Famous for the visible ringsystem around the planey');
+INSERT INTO public.planet VALUES (7, 'Uranus', 1, false, 'Uniquely tilted creating a year that alternates the poles twoards the sun.');
+INSERT INTO public.planet VALUES (8, 'Neptune', 1, false, 'Furthest known planet in the solar system with unexplained atmospheric phenomena.');
+INSERT INTO public.planet VALUES (9, 'Proxima Centauri d', 2, false, 'Among the lightest ever detected exoplanets.');
+INSERT INTO public.planet VALUES (10, 'Proxima Centauri b', 2, false, 'An exoplanet that orbits Proxima Centauri in the habitable zone.');
+INSERT INTO public.planet VALUES (11, 'Bernards star d', 5, false, 'a sub-earthmass exoplanet in close orbit to Bernards star.');
+INSERT INTO public.planet VALUES (12, 'Bernards star b', 5, false, 'a small planet with a 3.15 days orbital period.');
 
 
 --
 -- Data for Name: spaceship; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
+INSERT INTO public.spaceship VALUES (2, 8800000, 'NASAs Parker Solar Probe', false, NULL);
+INSERT INTO public.spaceship VALUES (3, 400, 'International Space Station', true, NULL);
+INSERT INTO public.spaceship VALUES (4, 410, 'Tiangong Space Station', true, NULL);
 
 
 --
@@ -298,6 +337,12 @@ INSERT INTO public.galaxy VALUES (6, 'Sagittarius', 12.0, 'Dwarf spheroidal gala
 --
 
 INSERT INTO public.star VALUES (1, 'Sun', 1, 'Yellow dwarf star', 15000000);
+INSERT INTO public.star VALUES (2, 'Proxima Centauri', 1, 'Red dwarf', NULL);
+INSERT INTO public.star VALUES (3, 'Rigil Kentaurus', 1, 'Yellow dwarf', NULL);
+INSERT INTO public.star VALUES (4, 'Toliman', 1, 'Orange dwarf', NULL);
+INSERT INTO public.star VALUES (5, 'Bernards Star', 1, 'Red dwarf', NULL);
+INSERT INTO public.star VALUES (6, 'Luhman 16 A', 1, 'Brown dwarf', NULL);
+INSERT INTO public.star VALUES (7, 'Luhman 16 B', 1, 'Brown dwarf', NULL);
 
 
 --
@@ -311,28 +356,28 @@ SELECT pg_catalog.setval('public.galaxy_galaxy_id_seq', 6, true);
 -- Name: moon_moon_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.moon_moon_id_seq', 1, false);
+SELECT pg_catalog.setval('public.moon_moon_id_seq', 24, true);
 
 
 --
 -- Name: planet_planet_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.planet_planet_id_seq', 1, false);
+SELECT pg_catalog.setval('public.planet_planet_id_seq', 12, true);
 
 
 --
 -- Name: spaceship_spaceship_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.spaceship_spaceship_id_seq', 1, false);
+SELECT pg_catalog.setval('public.spaceship_spaceship_id_seq', 4, true);
 
 
 --
 -- Name: star_star_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.star_star_id_seq', 1, true);
+SELECT pg_catalog.setval('public.star_star_id_seq', 7, true);
 
 
 --
